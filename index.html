@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AshaBridge Foundation | Community Care NGO</title>
+    <meta
+      name="description"
+      content="A responsive NGO website for AshaBridge Foundation, focused on education, health, dignity, and community-led impact."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="site-config.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="AshaBridge Foundation home" data-brand-link>
+        <span class="brand-mark" data-brand-initials>AB</span>
+        <span>
+          <strong data-brand-name>AshaBridge</strong>
+          <small data-brand-suffix>Foundation</small>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#programs">Programs</a>
+        <a href="#impact">Impact</a>
+        <a href="#stories">Stories</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a class="nav-donate" href="#donate">Donate</a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <img src="assets/ngo-hero.png" alt="Volunteers helping children and families at an outdoor community learning table" />
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow" data-hero-eyebrow>Education, health, and dignity for every community</p>
+          <h1 id="hero-title" data-hero-title>Building stronger futures with people, not for them.</h1>
+          <p class="hero-copy" data-hero-copy>
+            AshaBridge Foundation partners with local leaders to keep children learning,
+            families healthy, and neighborhoods ready to solve their own toughest challenges.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#donate">Donate now</a>
+            <a class="button secondary" href="#volunteer">Become a volunteer</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section intro" aria-label="Mission summary">
+        <div>
+          <p class="eyebrow">Our mission</p>
+          <h2 data-mission-title>Community care that lasts beyond a single campaign.</h2>
+        </div>
+        <p data-mission-body>
+          We work alongside teachers, health workers, parents, and youth groups to design practical
+          programs that communities can keep running long after the first grant or event.
+        </p>
+      </section>
+
+      <section class="section stats" id="impact" aria-label="Impact statistics">
+        <div class="stat-card">
+          <strong>18,400+</strong>
+          <span>children supported with learning kits and tutoring</span>
+        </div>
+        <div class="stat-card">
+          <strong>72</strong>
+          <span>community health camps organized with local clinics</span>
+        </div>
+        <div class="stat-card">
+          <strong>1,250</strong>
+          <span>trained volunteers and neighborhood champions</span>
+        </div>
+        <div class="stat-card">
+          <strong>94%</strong>
+          <span>of every donation goes directly to field programs</span>
+        </div>
+      </section>
+
+      <section class="section programs" id="programs">
+        <div class="section-heading">
+          <p class="eyebrow">What we do</p>
+          <h2>Focused programs with measurable outcomes.</h2>
+        </div>
+
+        <div class="program-grid">
+          <article class="program-card">
+            <span class="icon">01</span>
+            <h3>Learning Circles</h3>
+            <p>After-school tutoring, digital basics, reading support, and school readiness for children who need steady academic help.</p>
+          </article>
+          <article class="program-card">
+            <span class="icon">02</span>
+            <h3>Health Access</h3>
+            <p>Preventive screenings, nutrition counseling, menstrual health workshops, and referrals through trusted local partners.</p>
+          </article>
+          <article class="program-card">
+            <span class="icon">03</span>
+            <h3>Women Lead</h3>
+            <p>Skill-building groups, financial literacy, and small enterprise mentoring led by women from the same neighborhoods.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section split" id="stories">
+        <div class="story-panel">
+          <p class="eyebrow">Field story</p>
+          <h2 data-story-title>A classroom under the banyan tree became a weekly habit.</h2>
+          <p data-story-body>
+            When families asked for a safe place to study after school, volunteers opened a courtyard
+            learning circle. Six months later, the circle is run by local youth mentors and parents.
+          </p>
+          <a class="text-link" href="#contact">Invite us to your community</a>
+        </div>
+        <div class="donation-box" id="donate">
+          <p class="eyebrow">Give with confidence</p>
+          <h2 data-donation-title>Your support moves quickly.</h2>
+          <ul data-donation-amounts>
+            <li><strong>$15</strong> supplies learning materials for one child.</li>
+            <li><strong>$45</strong> funds a health screening day for five families.</li>
+            <li><strong>$120</strong> trains ten community volunteers.</li>
+          </ul>
+          <a
+            class="button primary full"
+            href="mailto:donate@ashabridge.org?subject=Donation%20Inquiry"
+            data-donation-cta
+          >Start a donation</a>
+        </div>
+      </section>
+
+      <section class="section payment-section" aria-labelledby="payment-title">
+        <div class="section-heading">
+          <p class="eyebrow">Payment methods</p>
+          <h2 id="payment-title">Choose the donation option that works for you.</h2>
+        </div>
+        <div class="payment-grid" data-payment-methods>
+          <article class="payment-card">
+            <h3>UPI</h3>
+            <p>UPI ID: yourname@upi</p>
+            <a class="text-link dark" href="#donate">Add UPI link</a>
+          </article>
+          <article class="payment-card">
+            <h3>Bank transfer</h3>
+            <p>Add your donation account name, bank, account number, and IFSC/SWIFT.</p>
+          </article>
+          <article class="payment-card">
+            <h3>Secure card payment</h3>
+            <p>Paste a Razorpay, Stripe, PayPal, or other secure checkout link.</p>
+            <a class="text-link dark" href="#donate">Add checkout link</a>
+          </article>
+        </div>
+        <p class="payment-note">
+          Keep card payments on a secure payment gateway. Do not collect card numbers directly on this static page.
+        </p>
+      </section>
+
+      <section class="section volunteer" id="volunteer">
+        <div>
+          <p class="eyebrow">Volunteer</p>
+          <h2>Bring your time, skills, or local knowledge.</h2>
+        </div>
+        <form class="volunteer-form" action="mailto:hello@ashabridge.org" method="post" enctype="text/plain" data-volunteer-form>
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@example.com" required />
+          </label>
+          <label>
+            How would you like to help?
+            <select name="interest" required>
+              <option value="">Choose an area</option>
+              <option>Teaching and mentoring</option>
+              <option>Health camp support</option>
+              <option>Fundraising</option>
+              <option>Community outreach</option>
+            </select>
+          </label>
+          <button class="button primary" type="submit">Send interest</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div>
+        <strong data-footer-name>AshaBridge Foundation</strong>
+        <p data-footer-tagline>Community-led education, health, and dignity programs.</p>
+      </div>
+      <address data-footer-address>
+        hello@ashabridge.org<br />
+        +1 555 018 2440<br />
+        120 Hope Street, Springfield
+      </address>
+    </footer>
+  </body>
+</html>
